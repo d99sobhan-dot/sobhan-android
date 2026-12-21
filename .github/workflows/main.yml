@@ -1,0 +1,7 @@
+mkdir -p /tmp/sobhan
+unzip -o SOBHAN-GitHub-Mobile-Upload.zip -d /tmp/sobhan
+cp -a /tmp/sobhan/AI-Viral-Studio-Android/. .
+rm -f SOBHAN-GitHub-Mobile-Upload.zip
+git add -A
+git commit -m "Extract SOBHAN Android project"
+git push origin main
